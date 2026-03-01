@@ -1,0 +1,28 @@
+items:
+  - name: Totem
+    price: 3.0
+    description: "A magical item that can save you from death."
+  - name: Obsidian
+    price: 1.5
+    description: "A tough block used for building and crafting."
+  - name: Crystal
+    price: 2.0
+    description: "A shimmering item that can be used in potions."
+  - name: Anchor
+    price: 5.0
+    description: "A special item that can hold your position in the game."
+  - name: Glowstone
+    price: 0.5
+    description: "A luminous block used for decoration."
+  - name: Experience Bottles
+    price: 1.0
+    description: "Bottles filled with experience points."
+  - name: Fireworks
+    price: 0.75
+    description: "Explosive items for celebrations in the game."
+  - name: Ender Pearls
+    price: 4.0
+    description: "Teleportation items that can be thrown."
+  - name: Golden Apples
+    price: 5.0
+    description: "A powerful food item that grants effects."
